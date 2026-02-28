@@ -22,7 +22,6 @@ All client data, documents, and sensitive information are stored locally on your
 When you import documents for verification:
 - Documents are encrypted immediately upon import
 - Data extraction is performed locally using Vision Language Models running on your device (via LM Studio)
-- Original documents can be securely shredded after processing
 - All document access is logged in the tamper-evident audit trail
 
 ### User Authentication
@@ -33,7 +32,7 @@ When you import documents for verification:
 
 ### Third-Party Services
 
-KYC Tool does not integrate with any third-party services or cloud platforms. Optional local AI processing requires LM Studio, which runs entirely on your machine.
+This tool does not integrate with any third-party services or cloud platforms. Optional local AI processing requires LM Studio, which runs entirely on your machine.
 
 ### Data Retention
 
