@@ -2,7 +2,7 @@
 
 ### Data Collection and Storage
 
-KYC Tool is designed with privacy as a core principle. The application:
+This tool is designed with privacy as a core principle. The application:
 
 - **Does not collect any personal data** from users or their clients
 - **Does not transmit data to external servers** — all processing occurs locally on your Mac
